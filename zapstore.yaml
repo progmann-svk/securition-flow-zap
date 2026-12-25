@@ -1,0 +1,19 @@
+repository: https://github.com/progmann-svk/securition-flow-zap
+name: Securitio Flow
+summary: Denný plánovač úloh, poznámok a návykov s dôrazom na súkromie
+description: |
+  Securitio Flow je zrozumiteľný denný plánovač a správca úloh pre Android.
+  Pomáha mať každodenné úlohy pod kontrolou, budovať návyky a sledovať
+  vlastné napredovanie.
+
+  ## Funkcie
+
+  - **Poznámky a úlohy** – prehľadná správa úloh, priority a náročnosť,
+    bezpečné poznámky.
+  - **Návyky a mindfulness** – definovanie návykov formou, ktorá motivuje
+    plniť ciele.
+  - **Štatistiky** – detailné sledovanie napredovania.
+  - **Bezpečné záznamy** – local-first prístup s dôrazom na súkromie
+    a bezpečnosť osobných dát a plánov.
+tags: [productivity, tasks, notes, habits]
+metadata_sources: [github]
