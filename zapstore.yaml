@@ -19,4 +19,13 @@ description: |
   Zásady ochrany osobných údajov:
   https://github.com/progmann-svk/securition-flow-zap/blob/main/PRIVACY.md
 tags: [productivity, tasks, notes, habits]
+icon: ./assets/icon.png
+images:
+  - ./screenshots/1.jpg
+  - ./screenshots/2.jpg
+  - ./screenshots/3.jpg
+  - ./screenshots/4.jpg
+  - ./screenshots/5.jpg
+  - ./screenshots/6.jpg
+  - ./screenshots/7.jpg
 metadata_sources: [github]
