@@ -15,5 +15,8 @@ description: |
   - **Štatistiky** – detailné sledovanie napredovania.
   - **Bezpečné záznamy** – local-first prístup s dôrazom na súkromie
     a bezpečnosť osobných dát a plánov.
+
+  Zásady ochrany osobných údajov:
+  https://github.com/progmann-svk/securition-flow-zap/blob/main/PRIVACY.md
 tags: [productivity, tasks, notes, habits]
 metadata_sources: [github]
